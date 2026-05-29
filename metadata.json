@@ -1,0 +1,6 @@
+{
+  "name": "Finance Tracker",
+  "description": "A simple mobile-first finance tracker that helps you log daily transactions, set monthly budgets, and view spending insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
